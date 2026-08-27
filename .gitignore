@@ -1,0 +1,24 @@
+# Conteudo do jogo: assets extraidos dos paks do Palworld sao da Pocketpair,
+# e um pak modificado e obra derivada. Nunca no repositorio.
+*.pak
+*.uasset
+*.uexp
+*.ucas
+*.utoc
+*.usmap
+
+# Runtime / build
+*.log
+bin/
+obj/
+node_modules/
+.wrangler/
+
+# Estado gerado em execucao
+pending_pickup.txt
+crash_blacklist.txt
+PalLevelDecisions_*.csv
+
+# Locais
+Thumbs.db
+desktop.ini
